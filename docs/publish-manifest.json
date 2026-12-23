@@ -1,0 +1,245 @@
+{
+  "schemaId": "edu-publish-manifest",
+  "schemaVersion": "2.0.0",
+  "courseId": "co-so-ly-thuyet-truyen-tin",
+  "platformVersion": "2.0.0",
+  "theme": {
+    "themeId": "scholarly-warm-stone",
+    "version": "2.0.0",
+    "pinned": false
+  },
+  "builtAt": "2026-12-22T17:02:38.547Z",
+  "fileCount": 47,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "course-overrides.css",
+      "bytes": 11702,
+      "sha256": "56776ab513be04c14eb3ede83d6a1d3477f74b60d6e4a9cb7b54d8e0ed44841f"
+    },
+    {
+      "path": "course.manifest.json",
+      "bytes": 3308,
+      "sha256": "39e188adbaaa9057fd3818ad72401faeb34c3b2180ce31040bf9d740d147d94e"
+    },
+    {
+      "path": "data/content/comm-studio-data.js",
+      "bytes": 95465,
+      "sha256": "fce5f264c4e81ea26e295ca6503ca658af7c84382329495934b3acc374540dbe"
+    },
+    {
+      "path": "data/content/math-solver.js",
+      "bytes": 17118,
+      "sha256": "a68469d02681be22a252ff9b80ff58903f7af49f2b83f9d1b7ae6cfd3cbfe5d5"
+    },
+    {
+      "path": "data/content/subject-data.js",
+      "bytes": 78597,
+      "sha256": "a8758d4c7dc3e3f1db0ea6be0432f46866520c708a620f4fbf33086eb0bcfeda"
+    },
+    {
+      "path": "data/content/units-ch1-2.js",
+      "bytes": 78353,
+      "sha256": "0a3b0b7163ca7ef8613ad0612a343f147df6fc67747f9348ea7eaa76d832e781"
+    },
+    {
+      "path": "data/content/units-ch3.js",
+      "bytes": 64880,
+      "sha256": "ecddabc05263d9ef0cce449015423e9c3da673657325a0d470908b004556df72"
+    },
+    {
+      "path": "data/content/units-ch4.js",
+      "bytes": 40347,
+      "sha256": "3d40e03549138ad0fd4e19b0683be26f678a9c37b4257c487187ec2250ad5485"
+    },
+    {
+      "path": "data/exams/blueprint.js",
+      "bytes": 7226,
+      "sha256": "b7a0646ca5435f98ce56d206ca8e61e32af01183231ea9b8f3fc3c6d9602d3f5"
+    },
+    {
+      "path": "data/plugins/comm-studio.js",
+      "bytes": 43702,
+      "sha256": "812fd948028038dfc50154a4e30f53a4061c051fab8805e626aa91f0c35e5eed"
+    },
+    {
+      "path": "data/plugins/diagrams.js",
+      "bytes": 9301,
+      "sha256": "3b2bc22ec919b810602614bfab03184d65776ca9f0f8e43dde6b4d6b65810300"
+    },
+    {
+      "path": "data/plugins/explanation-enhancer.js",
+      "bytes": 13317,
+      "sha256": "a43acb1efce072dbde2fbf318310e600782ddd95cb15a0ff0c27c30b997bf357"
+    },
+    {
+      "path": "data/plugins/math-typesetter.js",
+      "bytes": 28794,
+      "sha256": "17a6a4e077514e5016f8a769b5400a3299f0f73faecca26b3243bc9de4028d32"
+    },
+    {
+      "path": "data/question-bank/questions.js",
+      "bytes": 659603,
+      "sha256": "4bef50ddfaa599529fc2b46404dde2c3ad3a1e77370ce15d837f4420c8332929"
+    },
+    {
+      "path": "index.html",
+      "bytes": 9978,
+      "sha256": "c473ed9a15678a4b6ae68b56b93969abfde5feef44b6f3343a4be8456876eabc"
+    },
+    {
+      "path": "main.js",
+      "bytes": 2988,
+      "sha256": "bc0d27b2017fb897ff89e717620707e9833c55f75ba7511e72624b1d5f84585f"
+    },
+    {
+      "path": "vendor/core/exam-blueprint/constants.js",
+      "bytes": 1031,
+      "sha256": "e38858d79ac8b9ab769179f56e4e55d3870e55e1911147945ccb6d6afb4e12e8"
+    },
+    {
+      "path": "vendor/core/exam-blueprint/index.js",
+      "bytes": 64,
+      "sha256": "fa86d4830bca10d757f022c5ecf5745accbb8d29105f73eefde18cd4589455b4"
+    },
+    {
+      "path": "vendor/core/exam-blueprint/validator.js",
+      "bytes": 7931,
+      "sha256": "0d4ecab7426f9c06a0c0ff2b843d2238dbc0ec7362aa634ea1e376ed658fbe6b"
+    },
+    {
+      "path": "vendor/core/learning-engine/constants.js",
+      "bytes": 1047,
+      "sha256": "863958ee49f7e60b18d3f2200d984acdbf1de0698717a913951cc6b10551bc1b"
+    },
+    {
+      "path": "vendor/core/learning-engine/index.js",
+      "bytes": 134,
+      "sha256": "c74e186abae4262ba30b0974bb831d0ee22b7b9803df70a6cab2d1c5ded9365d"
+    },
+    {
+      "path": "vendor/core/learning-engine/learning-path.js",
+      "bytes": 3897,
+      "sha256": "f860c1c91dcadf763922bcba3900119010c5663e79992f1f3c790649b0fb998c"
+    },
+    {
+      "path": "vendor/core/learning-engine/prioritizer.js",
+      "bytes": 5510,
+      "sha256": "dc550a799f031b8ad3df988680a4da717116b58685ac916563706f5f562b21a6"
+    },
+    {
+      "path": "vendor/core/learning-engine/validator.js",
+      "bytes": 8575,
+      "sha256": "83eaa5ddb7c9bbcb6497640c2590612a1b417e8c86a7c88e988be13ae38e2a84"
+    },
+    {
+      "path": "vendor/design-system/components.css",
+      "bytes": 67361,
+      "sha256": "55a055b7efa2ec15264b478f238dd98664b98d3310607855e75760cff4bb350c"
+    },
+    {
+      "path": "vendor/design-system/theme-tokens.css",
+      "bytes": 11409,
+      "sha256": "27969a5b752a5e3a4ccb466f680b93f0600e11c2047a492256d3f3c8d897e1b7"
+    },
+    {
+      "path": "vendor/platform/course-runtime/academic-engine.js",
+      "bytes": 11817,
+      "sha256": "be296e4c89769b17805ed291b2b04ac0c7b5dba7a7f555f6b4a1185f384a8b6d"
+    },
+    {
+      "path": "vendor/platform/course-runtime/dom-safe.js",
+      "bytes": 6149,
+      "sha256": "c77a20028f5881b7cc0e7c65021a77bf61184e86793f7f2370adefb73c920fce"
+    },
+    {
+      "path": "vendor/platform/course-runtime/exam-generator.js",
+      "bytes": 13590,
+      "sha256": "2865effc0eda86d650730de088308797fab3ebfb4a65f6c0f9e4ff84791a755d"
+    },
+    {
+      "path": "vendor/platform/course-runtime/index.js",
+      "bytes": 75395,
+      "sha256": "53824f5ca3b697abecf698f8ee81a0553500df0d9ce2280252ade669b7bc9e9a"
+    },
+    {
+      "path": "vendor/platform/course-runtime/qbank-engine.js",
+      "bytes": 14709,
+      "sha256": "a46b86c056f43adda904e7ed786b6197236d93b4a67b7adbdff8d7e8588968ea"
+    },
+    {
+      "path": "vendor/platform/course-runtime/study-modes-engine.js",
+      "bytes": 15157,
+      "sha256": "4d6f7b8c77e01cb26607632e8448a468238dbe17e7c75ab0ba4fbd2af3426ec4"
+    },
+    {
+      "path": "vendor/platform/course-runtime/ui-select.js",
+      "bytes": 7257,
+      "sha256": "5bbfc65438cb1d96d6acf34941b5c03eed9b8f9798f975acd25117abd76ede4f"
+    },
+    {
+      "path": "vendor/platform/course-runtime/views-8020.js",
+      "bytes": 15603,
+      "sha256": "2f23e582b67cc79f9a404665caeecf29f77f538825e2acbd28ac5c70701cb54e"
+    },
+    {
+      "path": "vendor/platform/course-runtime/views-blueprint.js",
+      "bytes": 21727,
+      "sha256": "71316a78e0ab0d1e98e51fde235483aa23a9c8674ef47700c23d90bcfb33dda3"
+    },
+    {
+      "path": "vendor/platform/course-runtime/views-exam.js",
+      "bytes": 9199,
+      "sha256": "b61bb958a204db6b6c582f1f4b98995e4834f883881d71d4b450413ba687028a"
+    },
+    {
+      "path": "vendor/platform/course-runtime/views-learn.js",
+      "bytes": 37934,
+      "sha256": "331bc89dd1bf1a2c11c4e5636bb0fd16a2574aadcc67d218048b1b507dd6f825"
+    },
+    {
+      "path": "vendor/platform/course-runtime/views-library.js",
+      "bytes": 17092,
+      "sha256": "87aa1f82e47e982f5e464dcde3b574f737e260c42597c27c6ef78733e715bab1"
+    },
+    {
+      "path": "vendor/platform/course-runtime/views-overview.js",
+      "bytes": 14873,
+      "sha256": "13c2c6a462d4c35d6b5d2c176c231c7f5167c7ff4b56a66ed3f5008606ba0394"
+    },
+    {
+      "path": "vendor/platform/course-runtime/views-practice.js",
+      "bytes": 27224,
+      "sha256": "a1375882846768a7479a2f222c2057cceb4b7566013ae0d0e24b778cffa19052"
+    },
+    {
+      "path": "vendor/platform/course-runtime/views-study-modes.js",
+      "bytes": 31007,
+      "sha256": "880432209ec001e994b136c7ea5a7b92bdc3da98a546515dcf4afc53afcf9c33"
+    },
+    {
+      "path": "vendor/platform/design-governance/index.js",
+      "bytes": 171,
+      "sha256": "23ec25201aa188cf2a6d946ed15c2f4a3f38506877c866367fbb7b850e3776aa"
+    },
+    {
+      "path": "vendor/platform/design-governance/resolver.js",
+      "bytes": 6833,
+      "sha256": "8195424f705c877522b293164820acbb9e5349675425d53e7fb5f3e11b8f031a"
+    },
+    {
+      "path": "vendor/platform/storage-namespace/index.js",
+      "bytes": 211,
+      "sha256": "c04e6c251dd090c838e8d2ebea927ec97979814250c17ee593e0d7731a23c7a9"
+    },
+    {
+      "path": "vendor/platform/storage-namespace/namespace.js",
+      "bytes": 4197,
+      "sha256": "0bdf13252316b27b96f71c34bf3124ab436b241a4d8b5149c73f4a24a5fb4a03"
+    }
+  ]
+}

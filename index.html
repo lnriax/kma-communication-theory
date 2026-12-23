@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="vi" data-font-scale="md" data-reading-width="wide">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cơ sở Lý thuyết Truyền tin — EDU WEB STUDIO</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%236B3A5B'/><text x='16' y='21.5' text-anchor='middle' font-size='14' font-family='serif' font-weight='700' fill='%23FFFFFF'>TT</text></svg>" />
+  <script>
+    (function () {
+      try {
+        var ns = 'edu:course:co-so-ly-thuyet-truyen-tin:v2';
+        var t = localStorage.getItem(ns + ':theme') || 'light';
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        var f = localStorage.getItem(ns + ':fontScale') || 'md';
+        if (f === 'sm' || f === 'md' || f === 'lg') document.documentElement.setAttribute('data-font-scale', f);
+        var rw = localStorage.getItem(ns + ':readingWidth') || 'wide';
+        if (rw === 'narrow' || rw === 'standard' || rw === 'wide' || rw === 'full') {
+          document.documentElement.setAttribute('data-reading-width', rw);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./vendor/design-system/theme-tokens.css" />
+  <link rel="stylesheet" href="./vendor/design-system/components.css" />
+  <link rel="stylesheet" href="./course-overrides.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Chuyển tới nội dung chính</a>
+
+  <header id="appHeader" class="topbar">
+    <div id="topbarNormal" class="topbar-inner">
+      <div class="topbar-left">
+        <button id="brandHomeBtn" type="button" class="brand-btn" aria-label="Về Tổng quan học tập">
+          <span id="brandMarkSlot" class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name">Cơ sở Lý thuyết Truyền tin</span>
+            <span class="brand-sub">KMA · Giáo trình 4 Chương, Công thức, Giải bài & Thi thử</span>
+          </span>
+        </button>
+
+        <nav id="primaryNav" class="primary-nav" aria-label="Điều hướng 7 khu vực chính">
+          <button id="navOverviewBtn" type="button" class="primary-nav-btn" data-dest="overview">Tổng quan</button>
+          <button id="navLearnBtn" type="button" class="primary-nav-btn" data-dest="learn">Giáo trình</button>
+          <button id="navFast8020Btn" type="button" class="primary-nav-btn" data-dest="fast8020">Học 80/20</button>
+          <button id="navCommStudioBtn" type="button" class="primary-nav-btn">Công thức &amp; Giải bài</button>
+          <button id="navPracticeBtn" type="button" class="primary-nav-btn" data-dest="practice">Luyện tập</button>
+          <button id="navExamBtn" type="button" class="primary-nav-btn" data-dest="exam">Thi thử</button>
+          <button id="navLibraryBtn" type="button" class="primary-nav-btn" data-dest="library">Thư viện</button>
+        </nav>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="openSearchBtn" type="button" class="btn btn-ghost" aria-label="Mở tìm kiếm bài học, công thức và câu hỏi (phím /)">
+          <span id="searchIconSlot" aria-hidden="true"></span>
+          <span class="search-btn-label">Tìm kiếm</span>
+          <kbd class="kbd-hint" aria-hidden="true">/</kbd>
+        </button>
+        <button id="themeToggleBtn" type="button" class="btn btn-ghost" aria-label="Chuyển giao diện Sáng hoặc Tối"></button>
+      </div>
+    </div>
+
+    <div id="topbarExam" class="topbar-exam is-hidden" aria-label="Thanh điều khiển chế độ thi tập trung">
+      <div class="topbar-exam-left">
+        <span id="examBarTitle" class="exam-bar-title"></span>
+        <span id="examBarProgress" class="exam-bar-progress tabular-nums"></span>
+      </div>
+      <div class="topbar-exam-right">
+        <div id="examTimerPill" class="timer-pill tabular-nums">
+          <span id="examClockIconSlot" aria-hidden="true"></span>
+          <span id="quizTimerDisplay">60:00</span>
+        </div>
+        <button id="examPaletteToggleBtn" type="button" class="btn btn-secondary xl-only-flex" aria-controls="mobilePaletteDrawer" aria-expanded="false">
+          <span id="examPaletteIconSlot" aria-hidden="true"></span>
+          <span>Lưới câu</span>
+        </button>
+        <button id="examSubmitBtn" type="button" class="btn btn-primary">Nộp bài</button>
+        <button id="examExitBtn" type="button" class="btn btn-ghost" aria-label="Tạm thoát phòng thi về Tổng quan">Thoát</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent" class="workspace-main" tabindex="-1"></main>
+
+  <nav id="mobileBottomNav" class="mobile-bottom-nav" aria-label="Điều hướng di động">
+    <button id="mobNavOverviewBtn" type="button" class="mob-nav-btn" data-dest="overview">
+      <span class="mob-nav-icon" aria-hidden="true"></span>
+      <span class="mob-nav-label">Tổng quan</span>
+    </button>
+    <button id="mobNavLearnBtn" type="button" class="mob-nav-btn" data-dest="learn">
+      <span class="mob-nav-icon" aria-hidden="true"></span>
+      <span class="mob-nav-label">Giáo trình</span>
+    </button>
+    <button id="mobNavFast8020Btn" type="button" class="mob-nav-btn" data-dest="fast8020">
+      <span class="mob-nav-icon" aria-hidden="true"></span>
+      <span class="mob-nav-label">80/20</span>
+    </button>
+    <button id="mobNavCommStudioBtn" type="button" class="mob-nav-btn">
+      <span id="mobCommIconSlot" class="mob-nav-icon" aria-hidden="true"></span>
+      <span class="mob-nav-label">Giải bài</span>
+    </button>
+    <button id="mobNavPracticeBtn" type="button" class="mob-nav-btn" data-dest="practice">
+      <span class="mob-nav-icon" aria-hidden="true"></span>
+      <span class="mob-nav-label">Luyện tập</span>
+    </button>
+    <button id="mobNavExamBtn" type="button" class="mob-nav-btn" data-dest="exam">
+      <span class="mob-nav-icon" aria-hidden="true"></span>
+      <span class="mob-nav-label">Thi thử</span>
+    </button>
+    <button id="mobNavLibraryBtn" type="button" class="mob-nav-btn" data-dest="library">
+      <span class="mob-nav-icon" aria-hidden="true"></span>
+      <span class="mob-nav-label">Thư viện</span>
+    </button>
+  </nav>
+
+  <div id="mobileChapterDrawer" class="drawer-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="mobileChapterTitle">
+    <div id="mobileChapterBackdrop" class="drawer-backdrop"></div>
+    <aside class="drawer-panel drawer-panel-left">
+      <div class="drawer-head">
+        <span id="mobileChapterTitle" class="drawer-title">Mục lục Chương &amp; Bài học</span>
+        <button id="closeChapterDrawerBtn" type="button" class="btn btn-icon" aria-label="Đóng mục lục chương"></button>
+      </div>
+      <div id="mobileChapterDrawerBody" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <div id="contextDrawer" class="drawer-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="contextDrawerTitle">
+    <div id="contextDrawerBackdrop" class="drawer-backdrop"></div>
+    <aside class="drawer-panel drawer-panel-right">
+      <div class="drawer-head">
+        <span id="contextDrawerTitle" class="drawer-title">Mục tiêu &amp; Chuẩn đầu ra bài học</span>
+        <button id="closeContextDrawerBtn" type="button" class="btn btn-icon" aria-label="Đóng thông tin ngữ cảnh bài học"></button>
+      </div>
+      <div id="contextDrawerBody" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <div id="mobilePaletteDrawer" class="drawer-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="mobilePaletteTitle">
+    <div id="mobilePaletteBackdrop" class="drawer-backdrop"></div>
+    <aside class="drawer-panel drawer-panel-right">
+      <div class="drawer-head">
+        <span id="mobilePaletteTitle" class="drawer-title">Lưới điều hướng câu hỏi</span>
+        <button id="closeMobilePaletteBtn" type="button" class="btn btn-icon" aria-label="Đóng lưới câu hỏi"></button>
+      </div>
+      <div id="mobilePaletteContent" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <div id="searchModal" class="search-modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+    <div id="searchBackdrop" class="modal-backdrop"></div>
+    <div class="search-dialog">
+      <div class="search-dialog-head">
+        <label id="searchModalTitle" for="globalSearchInput" class="sr-only">Tìm kiếm bài giảng, công thức, khái niệm và câu hỏi</label>
+        <div class="search-field-wrap">
+          <span id="searchModalIconSlot" class="search-field-icon" aria-hidden="true"></span>
+          <input id="globalSearchInput" type="search" class="search-modal-input"
+                 placeholder="Tìm bài học, công thức, Entropy, Cyclic, Hilbert..."
+                 autocomplete="off" />
+        </div>
+        <button id="closeSearchModalBtn" type="button" class="btn btn-ghost">Đóng</button>
+      </div>
+      <div id="searchResultsBody" class="search-results-body"></div>
+    </div>
+  </div>
+
+  <div id="customModal" class="modal-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalMessage">
+    <div id="modalBackdrop" class="modal-backdrop"></div>
+    <div class="modal-card">
+      <h2 id="modalTitle" class="modal-title">Xác nhận</h2>
+      <p id="modalMessage" class="modal-message"></p>
+      <div id="modalActions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast is-hidden" role="status" aria-live="polite" aria-atomic="true">
+    <span id="toastIcon" class="toast-icon" aria-hidden="true"></span>
+    <span id="toastMsg" class="toast-msg"></span>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

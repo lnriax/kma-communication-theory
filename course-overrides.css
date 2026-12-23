@@ -1,0 +1,617 @@
+/* Course-specific layout & formula readability overrides for Cơ sở Lý thuyết Truyền tin.
+ * Strict Scholarly Warm Stone layout & reduced-motion accessibility rules enforced.
+ */
+
+.cslttt-studio-tabs,
+.cslttt-method-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 18px;
+}
+
+.cslttt-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.cslttt-toolbar-col {
+  min-width: 220px;
+}
+
+.cslttt-toolbar-grow {
+  flex: 1 1 260px;
+}
+
+.cslttt-search-input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cslttt-formula-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.cslttt-formula-card,
+.cslttt-notation-card,
+.cslttt-drill-card,
+.cslttt-diagram-card {
+  margin-bottom: 16px;
+  min-width: 0;
+}
+
+.cslttt-formula-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.cslttt-formula-title {
+  margin: 4px 0 10px;
+}
+
+.cslttt-math-box {
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 10px 0 12px;
+  overflow-x: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.cslttt-math-code {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.cslttt-symbol-list {
+  margin: 6px 0 10px;
+  padding-left: 18px;
+}
+
+.cslttt-symbol-list li {
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.cslttt-meta-block {
+  margin-top: 8px;
+}
+
+.cslttt-meta-line {
+  margin: 6px 0;
+  line-height: 1.55;
+}
+
+.cslttt-preline {
+  white-space: pre-line;
+  margin: 6px 0;
+  line-height: 1.55;
+}
+
+.cslttt-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.cslttt-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.cslttt-subbox,
+.cslttt-example-box {
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 10px;
+}
+
+.cslttt-table-scroll,
+.cslttt-diagram-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.cslttt-step-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 480px;
+}
+
+.cslttt-step-table th,
+.cslttt-step-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--color-border-subtle);
+  line-height: 1.5;
+}
+
+.cslttt-step-table thead th {
+  background-color: var(--color-surface-elevated);
+  font-weight: 700;
+}
+
+.cslttt-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.cslttt-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+#csltttStudioStage .ed-panel,
+#csltttStudioStage .custom-select,
+#csltttStudioStage .custom-select-trigger {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.cslttt-field-wide {
+  grid-column: 1 / -1;
+}
+
+.cslttt-btn-row,
+.cslttt-drill-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.cslttt-drill-input {
+  flex: 1 1 180px;
+  min-width: 140px;
+}
+
+.cslttt-drill-prompt {
+  margin: 6px 0 10px;
+  line-height: 1.55;
+  font-weight: 500;
+}
+
+.cslttt-calc-output {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.cslttt-section-gap {
+  margin-top: 14px;
+}
+
+.cslttt-diagram-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.cslttt-diagram-svg {
+  display: block;
+  width: 100%;
+  min-width: 540px;
+  height: auto;
+}
+
+#mainContent,
+#mainContent > *,
+#mainContent article,
+#mainContent section,
+#mainContent li,
+#mainContent p,
+.ed-panel,
+.fast8020-dossier,
+.dry-run-trace,
+.worked-step-list,
+.learn-reader,
+.cslttt-formula-grid > *,
+.cslttt-two-col > *,
+.cslttt-form-grid > *,
+.cslttt-diagram-card,
+.cslttt-diagram-scroll,
+.cslttt-math-box,
+.cslttt-subbox,
+.cslttt-example-box {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .cslttt-diagram-svg {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .ed-panel,
+  .fast8020-dossier,
+  .dry-run-trace,
+  .worked-step-list > li,
+  .learn-reader,
+  #mainContent article,
+  #mainContent section,
+  .cslttt-formula-card,
+  .cslttt-enhanced-explanation {
+    overflow-x: auto;
+  }
+
+  math {
+    font-size: 0.94em;
+  }
+}
+
+@media (max-width: 640px) {
+  .cslttt-two-col,
+  .cslttt-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cslttt-toolbar-col {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .cslttt-math-display {
+    text-align: left;
+  }
+
+  .cslttt-math-display > math {
+    font-size: 0.96em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cslttt-math-box,
+  .cslttt-diagram-svg,
+  .cslttt-math-display {
+    scroll-behavior: auto;
+  }
+}
+
+/* ==========================================================================
+   Typography Discipline & Native MathML Rendering (3-Role Font Governance)
+   1. --font-sans: All Vietnamese prose, controls, tables, drawers, explanations
+   2. --font-math: Exclusively <math> MathML elements
+   3. --font-mono: Exclusively bitstrings, matrix codes & preformatted blocks
+   ========================================================================== */
+
+.math-expr {
+  font-family: var(--font-sans);
+  font-size: inherit;
+  line-height: 1.72;
+}
+
+.ed-prose,
+.question-stem,
+.option-text,
+.cslttt-exp-prose,
+.cslttt-exp-opt-body,
+.cslttt-exp-subcall,
+.cslttt-exp-takeaway,
+.cslttt-provenance-body,
+button,
+input,
+select,
+textarea,
+table,
+th,
+td {
+  font-family: var(--font-sans);
+}
+
+math {
+  font-family: var(--font-math);
+  font-size: 1.04em;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
+.cslttt-math-display {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  margin: 10px 0;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.cslttt-math-display > math {
+  display: inline-math;
+  font-size: 1.12em;
+}
+
+code,
+pre,
+.cslttt-math-code {
+  font-family: var(--font-mono);
+}
+
+/* ==========================================================================
+   6-Part Pedagogical Explanation Engine (A-F + Collapsible Provenance)
+   ========================================================================== */
+
+.cslttt-enhanced-explanation {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 14px;
+  padding: 16px;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 10px;
+}
+
+.cslttt-exp-section {
+  min-width: 0;
+}
+
+.cslttt-exp-verdict-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cslttt-exp-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: var(--type-label);
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.cslttt-exp-badge.is-ok {
+  background-color: var(--tone-sage-bg);
+  border-color: var(--tone-sage-border);
+  color: var(--tone-sage-fg);
+}
+
+.cslttt-exp-badge.is-err {
+  background-color: var(--tone-rose-bg);
+  border-color: var(--tone-rose-border);
+  color: var(--tone-rose-fg);
+}
+
+.cslttt-exp-badge.is-warn {
+  background-color: var(--tone-amber-bg);
+  border-color: var(--tone-amber-border);
+  color: var(--tone-amber-fg);
+}
+
+.cslttt-exp-badge.is-info {
+  background-color: var(--tone-plum-bg);
+  border-color: var(--tone-plum-border);
+  color: var(--tone-plum-fg);
+}
+
+.cslttt-exp-answer-chip {
+  font-size: var(--type-small);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  padding: 3px 9px;
+  border-radius: 6px;
+  background-color: var(--tone-stone-bg);
+  border: 1px solid var(--tone-stone-border);
+}
+
+.cslttt-exp-user-chip {
+  font-size: var(--type-small);
+  color: var(--color-text-secondary);
+}
+
+.cslttt-exp-heading-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.cslttt-exp-heading {
+  font-family: var(--font-ui-heading);
+  font-size: var(--type-card);
+  font-weight: 650;
+  color: var(--color-text-primary);
+  margin: 0 0 8px;
+}
+
+.cslttt-exp-heading-row .cslttt-exp-heading {
+  margin-bottom: 0;
+}
+
+.cslttt-exp-prose {
+  margin: 0;
+  font-size: var(--type-body);
+  line-height: 1.72;
+  color: var(--color-text-primary);
+}
+
+.cslttt-exp-formula-box {
+  margin: 10px 0;
+}
+
+.cslttt-exp-subcall {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border-subtle);
+  font-size: var(--type-small);
+  line-height: 1.65;
+  color: var(--color-text-primary);
+}
+
+.cslttt-exp-opt-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.cslttt-exp-opt {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-subtle);
+  background-color: var(--color-surface);
+}
+
+.cslttt-exp-opt.is-right {
+  background-color: var(--tone-sage-bg);
+  border-color: var(--tone-sage-border);
+}
+
+.cslttt-exp-opt.is-chosen-wrong {
+  background-color: var(--tone-rose-bg);
+  border-color: var(--tone-rose-border);
+}
+
+.cslttt-exp-opt-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.cslttt-exp-opt-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 6px;
+  font-size: var(--type-label);
+  font-weight: 700;
+  background-color: var(--tone-stone-bg);
+  color: var(--tone-stone-fg);
+}
+
+.cslttt-exp-opt.is-right .cslttt-exp-opt-letter {
+  background-color: var(--tone-sage-border);
+  color: var(--tone-sage-fg);
+}
+
+.cslttt-exp-opt.is-chosen-wrong .cslttt-exp-opt-letter {
+  background-color: var(--tone-rose-border);
+  color: var(--tone-rose-fg);
+}
+
+.cslttt-exp-opt-tag {
+  font-size: var(--type-label);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.cslttt-exp-opt-body {
+  margin: 0;
+  font-size: var(--type-small);
+  line-height: 1.65;
+  color: var(--color-text-primary);
+}
+
+.cslttt-exp-example {
+  padding: 12px 14px;
+  border-radius: 8px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.cslttt-exp-takeaway {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: var(--tone-plum-bg);
+  border: 1px solid var(--tone-plum-border);
+  color: var(--color-text-primary);
+  font-size: var(--type-small);
+  line-height: 1.65;
+}
+
+.cslttt-exp-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.cslttt-provenance-details {
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 8px;
+  background-color: var(--color-control-bg);
+  padding: 8px 12px;
+}
+
+.cslttt-provenance-summary {
+  cursor: pointer;
+  font-size: var(--type-small);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.cslttt-provenance-body {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border-subtle);
+  font-size: var(--type-label);
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 640px) {
+  .cslttt-enhanced-explanation {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .cslttt-math-display {
+    padding: 8px 10px;
+  }
+
+  .cslttt-exp-verdict-row {
+    align-items: flex-start;
+  }
+}

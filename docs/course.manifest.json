@@ -1,0 +1,95 @@
+{
+  "schemaId": "edu-course-manifest",
+  "schemaVersion": "2.0.0",
+  "courseId": "co-so-ly-thuyet-truyen-tin",
+  "title": "Cơ sở Lý thuyết Truyền tin",
+  "shortTitle": "CSLTTT KMA",
+  "subtitle": "KMA · Giáo trình 4 Chương, Hệ thống Công thức, Giải bài & Thi thử",
+  "language": "vi",
+  "academicTerm": "2026-2027",
+  "profile": "mixed",
+  "platformCompatibility": "^2.0.0",
+  "entrypoints": {
+    "web": "index.html",
+    "content": "data/content/subject-data.js",
+    "questionBank": "data/question-bank/questions.js",
+    "blueprint": "data/exams/blueprint.js",
+    "plugins": "data/plugins/diagrams.js"
+  },
+  "features": {
+    "deepTheory": true,
+    "fast8020": true,
+    "practice": true,
+    "exam": true,
+    "blueprintView": true,
+    "library": true,
+    "flashcards": true,
+    "activeRecall": true,
+    "diagrams": true,
+    "baselineComparison": false,
+    "legacyRandomExam": false
+  },
+  "design": {
+    "themeId": "scholarly-warm-stone",
+    "themeVersion": "2.0.0",
+    "pinThemeVersion": false,
+    "overrideCss": "course-overrides.css",
+    "experimentalPreviewAllowed": false
+  },
+  "storage": {
+    "namespace": "edu:course:co-so-ly-thuyet-truyen-tin:v2"
+  },
+  "examConfig": {
+    "officialDurationMinutes": 60,
+    "legacyDurationMinutes": 45,
+    "codePrefix": "LTTT",
+    "shortExamLabel": "Thi thử",
+    "roomTitle": "Phòng Thi thử 40 câu (60 phút)",
+    "officialRuleTitle": "Quy định Đề thi Thực nghiệm (Đề mẫu 801 & KTHP)",
+    "cloGroupLabels": {
+      "CLO1": "CLO1 — Chương 1 & 2: Khái niệm, Entropy, Kênh DMC/BSC & Liên tục (16/40 câu)",
+      "CLO2": "CLO2 — Chương 3: Mã nguồn (Kraft, Huffman) & Mã kênh (Hamming, Cyclic KMA) (14/40 câu)",
+      "CLO3": "CLO3 — Chương 4: Fourier, Parseval, Tự tương quan R(τ)–G(ω), Hilbert & Kotelnikov (10/40 câu)"
+    },
+    "sourceLabels": {
+      "src-0001": "C1 LTTT.docx (Ôn tập C1)",
+      "src-0002": "C2 CSLTM (CSLTTT).docx (Ôn tập C2–C3)",
+      "src-0003": "CÂU HỎI ÔN TẬP 2023,2024.docx",
+      "src-0004": "Câu hỏi lý thuyết CSLTTT.docx",
+      "src-0005": "CƠ SỞ LÝ THUYẾT TÍN HIỆU W.docx (Ôn tập C4)",
+      "src-0007": "Giải bài tập Ôn tập LTTT (cuuduongthancong)",
+      "src-0010": "BG Lý Thuyết Truyền tin.pdf (PGS.TS. Nguyễn Bình)",
+      "src-0013": "Slide Chương 1.pdf (KMA)",
+      "src-0014": "Slide Chương 2.pdf (KMA)",
+      "src-0015": "Slide Chương 3.pdf (KMA)",
+      "src-0016": "Slide Chương 4.pdf (KMA)",
+      "src-0017": "co-so-ly-thuyet-truyen-tin-de-mau.pdf (Mã đề 801 · 40 câu)",
+      "src-0018": "Bài tập & Gợi ý giải Lý thuyết thông tin.pdf",
+      "src-0045": "Giữa kỳ 2024 lớp L06 (Teams)",
+      "src-0053": "Giữa kỳ 2024 lớp L02 (Teams, có đáp án tick)",
+      "src-0073": "Đề kết thúc học phần 2021–2022 (40 câu)"
+    }
+  },
+  "build": {
+    "publishDir": "publish",
+    "exclude": [
+      "source",
+      "intake",
+      "_backup_*",
+      "tests"
+    ]
+  },
+  "publish": {
+    "modes": [
+      "local_preview",
+      "standalone_artifact",
+      "github_pages",
+      "static_hosting",
+      "standalone_repo"
+    ]
+  },
+  "qualityStatus": {
+    "status": "verified",
+    "lastAudited": "2026-12-22"
+  }
+}
